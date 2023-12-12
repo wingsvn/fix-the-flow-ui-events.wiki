@@ -1,0 +1,1 @@
+Voor deze deeltaak is het de bedoeling dat we aan minstens 10 elementen een interactie toevoegen. Ik heb als eerst de repository geforkt naar mijn eigen GitHub account. Vervolgens heb ik per element bedacht welke interactie ik op welke UI event zou kunnen toepassen. Dit heb ik gedaan met behulp van de toegewezen bronnen.
