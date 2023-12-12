@@ -28,6 +28,8 @@ frontend.addEventListener('click', function clickhandler() {
 ```
 Ik heb een click event toegevoegd via de addEventListener en deze gekoppeld met .color. Bij klikken veranderd het element naar de layout van .color
 
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#frontend
+
 
 
 ## animatie 2: scale by double-click
@@ -61,6 +63,7 @@ design.addEventListener('dblclick', function scalehandler(){
 ```
 Ik heb een dblclick event toegevoegd via de addEventListener en deze gekoppeld met .scale. Bij dubbelklikken veranderd het element naar de layout van .scale.
 
+https://wingsvn.github.io/fix-the-flow-ui-events/#design
 
 ## animatie 3: rotate by hover
 ```css
@@ -94,7 +97,7 @@ function rotatehandler() {
 
 Ik heb met mouseover een hover event toegevoegd via de addEventListener en deze gekoppeld met .rotate. Bij hoveren veranderd het element naar de layout van class rotate.
 
-
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#and
 
 
 ## animatie 4: shake by keydown
@@ -141,7 +144,7 @@ function shakehandler(tab) {
 ```
 Ik heb het keydown event toegevoegd aan addEventListener en deze gekoppeld met .shake. Bij hoveren veranderd het element naar de layout van class shake.
 
-
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#development
 
 ## animatie 5: skew by click
 
@@ -161,6 +164,8 @@ function skewhandler() {
 };
 ```
 Ik heb het click event toegevoegd aan addEventListener en deze gekoppeld met de class skew. Bij klikken veranderd het element naar de layout van class shake.
+
+link:https://wingsvn.github.io/fix-the-flow-ui-events/#sprint-5
 
 ## animatie 6: bounce by double-click
 
@@ -197,6 +202,8 @@ function translatehandler() {
 ```
 Ik heb het double-click event toegevoegd aan addEventListener en deze gekoppeld met de class bounce. Bij klikken van het element, gaat de animatie in zijn werk.
 
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#fix
+
 ## animatie 7: jump by click
 ```css
 .jumpjump {
@@ -230,6 +237,9 @@ function jumpjumphandler() {
   the.classList.toggle('jumpjump')
 };
 ```
+
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#the
+
 
 ## animatie 8: change of background-colors by hover
 ```css
@@ -268,6 +278,8 @@ function colorchangehandler() {
 };
 ```
 
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#flow
+
 ## animatie 9: rectangle by keydown
 
 ```css
@@ -285,6 +297,8 @@ function borderhandler() {
   user.classList.toggle('borders')
 };
 ```
+
+link: https://wingsvn.github.io/fix-the-flow-ui-events/#user
 
 ## animatie 10: flip by click
 ```css
@@ -320,3 +334,5 @@ function fliphandler() {
 Ik heb een click event toegevoeg aan de .addEventListener en deze heb ik gekoppeld met de class. .flip.
 
 
+
+Link: https://wingsvn.github.io/fix-the-flow-ui-events/#interface
