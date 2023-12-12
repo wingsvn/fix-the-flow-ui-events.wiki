@@ -46,13 +46,13 @@ Ik heb voor elk element een schets en breakdown gemaakt.
 
 ## animatie 8
 
-<img width="537" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/debe9a94-e42d-41b6-a01c-c1ef0bbe58d8">
+<img width="539" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/55df8654-8e70-4e81-ae6f-2dbd8e1b3655">
 
 > interactie: bij hoveren, krijg je een wijziging in achtergrondkleuren.
 
 ## animatie 9
 
-<img width="537" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/09c8d9e1-b9a7-4fe9-ba51-7abd20e9d14b">
+<img width="501" alt="Scherm­afbeelding 2023-12-13 om 00 18 29" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/ef04b91b-72a7-431d-8b27-348849431b6b">
 
 > interactie: bij het indrukken van een toets, verandert de border-radius en krijgt het element scherpere hoeken.
 
