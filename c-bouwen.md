@@ -12,6 +12,8 @@ javascript
 
 
 ## animatie 1: change of background-color on click
+<img width="493" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/13f4ba16-3113-4f0b-bc51-e9fbb8ebb00d">
+
 ``` css
 .color {
   background-color: rgb(43, 169, 169);
@@ -31,6 +33,8 @@ Ik heb een click event toegevoegd via de addEventListener en deze gekoppeld met 
 
 
 ## animatie 2: scale by double-click
+<img width="524" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/70063a92-8a73-45bc-8195-0dd8788621f6">
+
 ```css
 .scale {
   animation-name: scale;
@@ -64,6 +68,9 @@ Ik heb een dblclick event toegevoegd via de addEventListener en deze gekoppeld m
 
 
 ## animatie 3: rotate by hover
+
+<img width="508" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/2a65d132-fdf8-4528-a5a0-22168f51f564">
+
 ```css
 .rotate {
   animation-name: rotate;
@@ -98,6 +105,9 @@ Ik heb met mouseover een hover event toegevoegd via de addEventListener en deze 
 
 
 ## animatie 4: shake by keydown
+
+<img width="534" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/aaf8517f-318e-41ca-8371-dbdb263cbad8">
+
 ```css
 .shake {
   animation-name: shake;
@@ -145,6 +155,8 @@ Ik heb het keydown event toegevoegd aan addEventListener en deze gekoppeld met .
 
 ## animatie 5: skew by click
 
+<img width="523" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/993c2d19-ea16-4cf2-a11a-f23196f2b2aa">
+
 ```css
 .skew {
   transform: skew(-25deg, 5deg);
@@ -165,6 +177,8 @@ Ik heb het click event toegevoegd aan addEventListener en deze gekoppeld met de 
 
 
 ## animatie 6: bounce by double-click
+
+<img width="544" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/d7b4f3c5-179f-46b6-b6e2-9a3a378d5910">
 
 ```css
 .translate {
@@ -201,6 +215,9 @@ Ik heb het double-click event toegevoegd aan addEventListener en deze gekoppeld 
 
 
 ## animatie 7: jump by click
+
+<img width="537" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/feda8c1c-271e-4d86-b56d-b7f452f1fbef">
+
 ```css
 .jumpjump {
   animation-name:jumpjump;
@@ -237,6 +254,9 @@ function jumpjumphandler() {
 
 
 ## animatie 8: change of background-colors by hover
+
+<img width="539" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/55df8654-8e70-4e81-ae6f-2dbd8e1b3655">
+
 ```css
 .background {
   animation-name: background-change;
@@ -277,6 +297,8 @@ function colorchangehandler() {
 
 ## animatie 9: rectangle by keydown
 
+<img width="501" alt="Scherm­afbeelding 2023-12-13 om 00 18 29" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/ef04b91b-72a7-431d-8b27-348849431b6b">
+
 ```css
 .borders {
   border-radius: 0.5rem;
@@ -296,6 +318,9 @@ function borderhandler() {
 
 
 ## animatie 10: flip by click
+
+<img width="529" alt="image" src="https://github.com/wingsvn/fix-the-flow-ui-events/assets/144009709/cbea46a6-ed22-4b68-b5c7-02449e160b49">
+
 ```css
 
 .flip {
